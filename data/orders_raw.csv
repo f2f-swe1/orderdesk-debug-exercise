@@ -1,0 +1,115 @@
+order_ref,customer,placed_at,status,sku,qty,unit_price
+ORD-1001,Northgate Co-op,2024-03-01 23:09:00,delivered,TOM-10,17,2.40
+ORD-1002,Sunrise Mart,2024-03-01 23:37:00,new,TOM-10,58,2.40
+ORD-1002,Sunrise Mart,2024-03-01 23:37:00,new,APL-08,35,3.10
+ORD-1003,Green Valley Foods,2024-03-01 11:35:00,delivered,BAN-12,33,1.95
+ORD-1004,Metro Fresh,2024-03-01 08:36:00,cancelled,TOM-10,42,2.40
+ORD-1004,Metro Fresh,2024-03-01 08:36:00,cancelled,ONI-05,"1,200",1.15
+ORD-1004,Metro Fresh,2024-03-01 08:36:00,cancelled,APL-08,20,3.10
+ORD-1004,Metro Fresh,2024-03-01 08:36:00,cancelled,POT-25,44,0.85
+ORD-1005,Northgate Co-op,2024-03-02 14:06:00,cancelled,POT-25,13,0.85
+ORD-1005,Northgate Co-op,2024-03-02 14:06:00,cancelled,TOM-10,12,2.40
+ORD-1006,Harbor Grocers,2024-03-02 17:31:00,cancelled,POT-25,36,0.85
+ORD-1006,Harbor Grocers,2024-03-02 17:31:00,cancelled,MNG-04,,6.20
+ORD-1006,Harbor Grocers,2024-03-02 17:31:00,cancelled,BAN-12,78,1.95
+ORD-1006,Harbor Grocers,2024-03-02 17:31:00,cancelled,ONI-05,72,1.15
+ORD-1007,Northgate Co-op,2024-03-03 07:56:00,shipped,POT-25,58,0.85
+ORD-1007,Northgate Co-op,2024-03-03 07:56:00,shipped,BAN-12,48,1.95
+ORD-1007,Northgate Co-op,2024-03-03 07:56:00,shipped,TOM-10,67,2.40
+ORD-1007,Northgate Co-op,2024-03-03 07:56:00,shipped,MNG-04,"1,050",6.20
+ORD-1008,Northgate Co-op,2024-03-02 11:48:00,cancelled,POT-25,63,0.85
+ORD-1008,Northgate Co-op,2024-03-02 11:48:00,cancelled,APL-08,16,3.10
+ORD-1008,Northgate Co-op,2024-03-02 11:48:00,cancelled,MNG-04,65,6.20
+ORD-1009,Sunrise Mart,2024-03-03 11:03:00,shipped,POT-25,50,0.85
+ORD-1009,Sunrise Mart,2024-03-03 11:03:00,shipped,MNG-04,83,6.20
+ORD-1009,Sunrise Mart,2024-03-03 11:03:00,shipped,APL-08,68,3.10
+ORD-1009,Sunrise Mart,2024-03-03 11:03:00,shipped,TOM-10,32,2.40
+ORD-1010,Sunrise Mart,2024-03-03 20:08:00,packed,MNG-04,56,6.20
+ORD-1010,Sunrise Mart,2024-03-03 20:08:00,packed,APL-08,40,3.10
+ORD-1010,Sunrise Mart,2024-03-03 20:08:00,packed,TOM-10,60,2.40
+ORD-1010,Sunrise Mart,2024-03-03 20:08:00,packed,BAN-12,40,1.95
+ORD-1011,Metro Fresh,2024-03-03 23:22:00,delivered,ONI-05,"2,500",1.15
+ORD-1011,Metro Fresh,2024-03-03 23:22:00,delivered,TOM-10,89,2.40
+ORD-1012,Green Valley Foods,2024-03-03 17:00:00,delivered,POT-25,23,0.85
+ORD-1012,Green Valley Foods,2024-03-03 17:00:00,delivered,APL-08,73,3.10
+ORD-1013,Sunrise Mart,2024-03-04 23:39:00,cancelled,ONI-05,76,1.15
+ORD-1013,Sunrise Mart,2024-03-04 23:39:00,cancelled,BAN-12,55,1.95
+ORD-1013,Sunrise Mart,2024-03-04 23:39:00,cancelled,TOM-10,55,2.40
+ORD-1014,Green Valley Foods,2024-03-04 11:30:00,delivered,ONI-05,31,1.15
+ORD-1015,Green Valley Foods,2024-03-05 07:10:00,new,BAN-12,77,1.95
+ORD-1015,Green Valley Foods,2024-03-05 07:10:00,new,TOM-10,73,2.40
+ORD-1015,Green Valley Foods,2024-03-05 07:10:00,new,APL-08,51,3.10
+ORD-1016,Harbor Grocers,2024-03-04 08:04:00,packed,ONI-05,65,1.15
+ORD-1016,Harbor Grocers,2024-03-04 08:04:00,packed,POT-25,19,0.85
+ORD-1016,Harbor Grocers,2024-03-04 08:04:00,packed,BAN-12,64,1.95
+ORD-1016,Harbor Grocers,2024-03-04 08:04:00,packed,MNG-04,66,6.20
+ORD-1017,Harbor Grocers,2024-03-05 20:05:00,packed,APL-08,abc,3.10
+ORD-1018,Northgate Co-op,2024-03-06 07:53:00,packed,ONI-05,51,1.15
+ORD-1019,Harbor Grocers,2024-03-05 14:44:00,cancelled,BAN-12,87,1.95
+ORD-1020,Northgate Co-op,2024-03-05 11:44:00,shipped,ONI-05,74,1.15
+ORD-1020,Northgate Co-op,2024-03-05 11:44:00,shipped,POT-25,47,0.85
+ORD-1020,Northgate Co-op,2024-03-05 11:44:00,shipped,APL-08,33,3.10
+ORD-1021,Sunrise Mart,2024-03-06 17:51:00,packed,APL-08,50,3.10
+ORD-1021,Sunrise Mart,2024-03-06 17:51:00,packed,ONI-05,8,1.15
+ORD-1021,Sunrise Mart,2024-03-06 17:51:00,packed,BAN-12,40,1.95
+ORD-1021,Sunrise Mart,2024-03-06 17:51:00,packed,POT-25,38,0.85
+ORD-1022,Green Valley Foods,2024-03-06 17:44:00,cancelled,MNG-04,33,6.20
+ORD-1022,Green Valley Foods,2024-03-06 17:44:00,cancelled,POT-25,34,0.85
+ORD-1022,Green Valley Foods,2024-03-06 17:44:00,cancelled,BAN-12,30,1.95
+ORD-1023,Kiran Traders,2024-03-06 23:13:00,delivered,MNG-04,49,6.20
+ORD-1024,Sunrise Mart,2024-03-06 11:53:00,new,APL-08,86,3.10
+ORD-1024,Sunrise Mart,2024-03-06 11:53:00,new,ONI-05,16,1.15
+ORD-1024,Sunrise Mart,2024-03-06 11:53:00,new,MNG-04,55,6.20
+ORD-1024,Sunrise Mart,2024-03-06 11:53:00,new,TOM-10,56,2.40
+ORD-1025,Metro Fresh,2024-03-07 11:46:00,packed,ONI-05,80,1.15
+ORD-1025,Metro Fresh,2024-03-07 11:46:00,packed,TOM-10,88,2.40
+ORD-1026,Northgate Co-op,2024-03-07 14:39:00,cancelled,APL-08,21,3.10
+ORD-1026,Northgate Co-op,2024-03-07 14:39:00,cancelled,POT-25,6,0.85
+ORD-1026,Northgate Co-op,2024-03-07 14:39:00,cancelled,ONI-05,88,1.15
+ORD-1026,Northgate Co-op,2024-03-07 14:39:00,cancelled,BAN-12,72,1.95
+ORD-1027,Metro Fresh,2024-03-07 14:27:00,packed,TOM-10,42,2.40
+ORD-1027,Metro Fresh,2024-03-07 14:27:00,packed,POT-25,35,0.85
+ORD-1028,Kiran Traders,2024-03-07 23:16:00,cancelled,ONI-05,79,1.15
+ORD-1028,Kiran Traders,2024-03-07 23:16:00,cancelled,TOM-10,58,2.40
+ORD-1028,Kiran Traders,2024-03-07 23:16:00,cancelled,POT-25,21,0.85
+ORD-1028,Kiran Traders,2024-03-07 23:16:00,cancelled,APL-08,24,3.10
+ORD-1029,Metro Fresh,2024-03-08 08:55:00,delivered,BAN-12,27,1.95
+ORD-1029,Metro Fresh,2024-03-08 08:55:00,delivered,TOM-10,65,2.40
+ORD-1030,Green Valley Foods,2024-03-08 11:35:00,new,APL-08,76,3.10
+ORD-1030,Green Valley Foods,2024-03-08 11:35:00,new,BAN-12,36,1.95
+ORD-1030,Green Valley Foods,2024-03-08 11:35:00,new,MNG-04,40,6.20
+ORD-1031,Harbor Grocers,2024-03-08 08:49:00,new,BAN-12,83,1.95
+ORD-1031,Harbor Grocers,2024-03-08 08:49:00,new,TOM-10,82,2.40
+ORD-1031,Harbor Grocers,2024-03-08 08:49:00,new,APL-08,30,3.10
+ORD-1031,Harbor Grocers,2024-03-08 08:49:00,new,ONI-05,40,1.15
+ORD-1032,Metro Fresh,2024-03-09 07:32:00,cancelled,BAN-12,62,1.95
+ORD-1032,Metro Fresh,2024-03-09 07:32:00,cancelled,ONI-05,58,1.15
+ORD-1032,Metro Fresh,2024-03-09 07:32:00,cancelled,POT-25,55,0.85
+ORD-1032,Metro Fresh,2024-03-09 07:32:00,cancelled,MNG-04,45,6.20
+ORD-1033,Metro Fresh,2024-03-09 11:42:00,packed,TOM-10,87,2.40
+ORD-1033,Metro Fresh,2024-03-09 11:42:00,packed,ONI-05,51,1.15
+ORD-1033,Metro Fresh,2024-03-09 11:42:00,packed,POT-25,37,0.85
+ORD-1033,Metro Fresh,2024-03-09 11:42:00,packed,APL-08,64,3.10
+ORD-1034,Kiran Traders,2024-03-09 17:47:00,new,MNG-04,60,6.20
+ORD-1034,Kiran Traders,2024-03-09 17:47:00,new,ONI-05,56,1.15
+ORD-1034,Kiran Traders,2024-03-09 17:47:00,new,BAN-12,58,1.95
+ORD-1034,Kiran Traders,2024-03-09 17:47:00,new,TOM-10,50,2.40
+ORD-1035,Northgate Co-op,2024-03-09 23:05:00,shipped,POT-25,63,0.85
+ORD-1036,Green Valley Foods,2024-03-10 07:45:00,new,POT-25,19,0.85
+ORD-1036,Green Valley Foods,2024-03-10 07:45:00,new,BAN-12,18,1.95
+ORD-1036,Green Valley Foods,2024-03-10 07:45:00,new,APL-08,38,3.10
+ORD-1036,Green Valley Foods,2024-03-10 07:45:00,new,MNG-04,10,6.20
+ORD-1037,Northgate Co-op,2024-03-10 14:17:00,packed,APL-08,70,3.10
+ORD-1037,Northgate Co-op,2024-03-10 14:17:00,packed,POT-25,68,0.85
+ORD-1037,Northgate Co-op,2024-03-10 14:17:00,packed,MNG-04,46,6.20
+ORD-1037,Northgate Co-op,2024-03-10 14:17:00,packed,TOM-10,40,2.40
+ORD-1038,Green Valley Foods,2024-03-10 08:51:00,packed,TOM-10,38,2.40
+ORD-1038,Green Valley Foods,2024-03-10 08:51:00,packed,POT-25,82,0.85
+ORD-1038,Green Valley Foods,2024-03-10 08:51:00,packed,APL-08,13,3.10
+ORD-1038,Green Valley Foods,2024-03-10 08:51:00,packed,BAN-12,20,1.95
+ORD-1039,Northgate Co-op,2024-03-11 07:00:00,shipped,POT-25,35,0.85
+ORD-1039,Northgate Co-op,2024-03-11 07:00:00,shipped,BAN-12,25,1.95
+ORD-1039,Northgate Co-op,2024-03-11 07:00:00,shipped,ONI-05,11,1.15
+ORD-1039,Northgate Co-op,2024-03-11 07:00:00,shipped,TOM-10,30,2.40
+ORD-1040,Northgate Co-op,2024-03-10 20:40:00,shipped,POT-25,27,0.85
+ORD-1040,Northgate Co-op,2024-03-10 20:40:00,shipped,MNG-04,49,6.20

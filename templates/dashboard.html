@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>OrderDesk</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 2rem; max-width: 960px; }
+  section { border: 1px solid #ccc; border-radius: 6px; padding: 1rem; margin-bottom: 1.5rem; }
+  table { border-collapse: collapse; width: 100%; }
+  td, th { border-bottom: 1px solid #eee; padding: 4px 8px; text-align: left; }
+  .err { color: #b00020; }
+</style>
+</head>
+<body>
+<h1>OrderDesk</h1>
+
+<section>
+  <h2>Orders</h2>
+  <label>Status
+    <select id="statusFilter">
+      <option value="">all</option><option>new</option><option>packed</option>
+      <option>shipped</option><option>delivered</option><option>cancelled</option>
+    </select>
+  </label>
+  <button id="prev">&laquo; prev</button> <span id="pageInfo"></span> <button id="next">next &raquo;</button>
+  <p id="ordersMsg"></p>
+  <table><thead><tr><th>Ref</th><th>Customer</th><th>Placed</th><th>Status</th><th>Total</th></tr></thead>
+  <tbody id="ordersBody"></tbody></table>
+</section>
+
+<section>
+  <h2>Revenue summary</h2>
+  <label>From <input type="date" id="from" value="2024-03-01"></label>
+  <label>To <input type="date" id="to" value="2024-03-10"></label>
+  <button id="load">Load</button>
+  <p id="summaryMsg"></p>
+  <table><tbody id="summaryBody"></tbody></table>
+  <p><strong>Total: <span id="grandTotal">-</span></strong></p>
+</section>
+
+<script>
+  let page = 1;
+
+  async function loadOrders() {
+    const msg = document.getElementById("ordersMsg");
+    msg.textContent = ""; msg.className = "";
+    const status = document.getElementById("statusFilter").value;
+    try {
+      const res = await fetch(`/api/orders/?page=${page}&page_size=10&status=${status}`);
+      if (!res.ok) throw new Error(res.status);
+      const data = await res.json();
+      document.getElementById("pageInfo").textContent =
+        `page ${data.page} of ${Math.max(1, Math.ceil(data.count / data.page_size))} (${data.count} orders)`;
+      document.getElementById("ordersBody").innerHTML = data.results.map(o =>
+        `<tr><td>${o.order_ref}</td><td>${o.customer}</td><td>${o.placed_at.slice(0, 10)}</td>
+         <td>${o.status}</td><td>${Number(o.total).toFixed(2)}</td></tr>`).join("");
+    } catch (e) {
+      msg.textContent = "Could not load orders."; msg.className = "err";
+    }
+  }
+
+  async function loadSummary() {
+    const msg = document.getElementById("summaryMsg");
+    msg.textContent = ""; msg.className = "";
+    const from = document.getElementById("from").value;
+    const to = document.getElementById("to").value;
+    try {
+      const res = await fetch(`/api/summary/?date_from=${from}&date_to=${to}`);
+      if (!res.ok) throw new Error(res.status);
+      const data = await res.json();
+      document.getElementById("summaryBody").innerHTML = data.days.map(d =>
+        `<tr><td>${d.date}</td><td>${Number(d.revenue).toFixed(2)}</td></tr>`).join("");
+      document.getElementById("grandTotal").textContent = Number(data.total_revenue).toFixed(2);
+    } catch (e) {
+      msg.textContent = "Could not load the summary."; msg.className = "err";
+    }
+  }
+
+  document.getElementById("statusFilter").onchange = () => { page = 1; loadOrders(); };
+  document.getElementById("prev").onclick = () => { if (page > 1) { page--; loadOrders(); } };
+  document.getElementById("next").onclick = () => { page++; loadOrders(); };
+  document.getElementById("load").onclick = loadSummary;
+  loadOrders(); loadSummary();
+</script>
+</body>
+</html>
